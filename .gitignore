@@ -3,3 +3,4 @@ venv/
 target/
 logs/
 .env
+.DS_Store
